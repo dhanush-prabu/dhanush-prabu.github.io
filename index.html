@@ -82,6 +82,7 @@
       <symbol id="i-swap" viewBox="0 0 24 24"><path d="m17 3 4 4-4 4M21 7H8a4 4 0 0 0-4 4M7 21l-4-4 4-4M3 17h13a4 4 0 0 0 4-4"/></symbol>
       <symbol id="i-wifi" viewBox="0 0 24 24"><path d="M2 9a15 15 0 0 1 20 0M5 12.5a10.5 10.5 0 0 1 14 0M8.5 16a5.5 5.5 0 0 1 7 0M12 19.5h.01"/></symbol>
       <symbol id="i-pie" viewBox="0 0 24 24"><path d="M21 12A9 9 0 1 1 12 3v9h9z"/><path d="M15.5 3.6A9 9 0 0 1 20.4 8.5H15.5V3.6z"/></symbol>
+      <symbol id="i-pointer" viewBox="0 0 24 24"><path d="m4 3 7 17 2.5-6.5L20 11 4 3z"/></symbol>
       <symbol id="i-repo" viewBox="0 0 24 24"><path d="M4 4.5A2.5 2.5 0 0 1 6.5 2H20v17H6.5A2.5 2.5 0 0 0 4 21.5v-17zM4 19.5A2.5 2.5 0 0 1 6.5 17H20"/></symbol>
       <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9L12 3z"/></symbol>
       <symbol id="i-fork" viewBox="0 0 24 24"><circle cx="6" cy="5" r="2"/><circle cx="18" cy="5" r="2"/><circle cx="12" cy="19" r="2"/><path d="M6 7v1a3 3 0 0 0 3 3h6a3 3 0 0 0 3-3V7M12 11v6"/></symbol>
@@ -483,8 +484,32 @@
 
         <div class="project-grid" id="projectGrid">
 
+          <article class="project wide reveal spot tilt-card" data-case="deskpilot" style="--hue:222">
+            <div class="p-art">
+              <svg class="ico"><use href="#i-pointer"/></svg><span class="p-num">01</span>
+              <img class="p-shot" src="deskpilot.webp" width="1100" height="637" loading="lazy" decoding="async" alt="DeskPilot's home panel in dark mode: ways to get help on the left, a question box and recent answers in the middle, the task queue on the right" />
+            </div>
+            <div class="p-body">
+              <div class="p-top"><span class="p-badge info"><i></i> Desktop app</span><span class="p-kind">Personal project</span></div>
+              <h3>DeskPilot AI</h3>
+              <p class="p-sub">Voice-first AI assistant for Windows</p>
+              <p>Hold a key and ask about anything on your screen. It answers out loud, points at the right button, guides you step by step, or does the task for you while you watch.</p>
+              <ul class="p-points">
+                <li>Finds the real button through Windows UI Automation</li>
+                <li>Right control on all 50 screens of my pointing benchmark</li>
+                <li>Safety rules in code: paying and deleting are left to you</li>
+                <li>2,900+ automated tests</li>
+              </ul>
+              <ul class="tags"><li>Python</li><li>PySide6 (Qt)</li><li>AI agents</li><li>UI Automation</li><li>faster-whisper</li><li>pytest</li></ul>
+              <div class="p-actions">
+                <button class="p-case" type="button" aria-haspopup="dialog" aria-label="Open the DeskPilot AI case study">Case study <svg class="ico"><use href="#i-arrow"/></svg></button>
+                <span class="p-kind">Private repository</span>
+              </div>
+            </div>
+          </article>
+
           <article class="project reveal spot tilt-card" data-case="datalens" style="--hue:300">
-            <div class="p-art"><svg class="ico"><use href="#i-wifi"/></svg><span class="p-num">01</span></div>
+            <div class="p-art"><svg class="ico"><use href="#i-wifi"/></svg><span class="p-num">02</span></div>
             <div class="p-body">
               <div class="p-top"><span class="p-badge info"><i></i> Android app</span><span class="p-kind">Personal project</span></div>
               <h3>DataLens</h3>
@@ -504,7 +529,7 @@
           </article>
 
           <article class="project reveal spot tilt-card" data-case="spendwise" style="--hue:25">
-            <div class="p-art"><svg class="ico"><use href="#i-pie"/></svg><span class="p-num">02</span></div>
+            <div class="p-art"><svg class="ico"><use href="#i-pie"/></svg><span class="p-num">03</span></div>
             <div class="p-body">
               <div class="p-top"><span class="p-badge info"><i></i> Full-stack</span><span class="p-kind">Personal project</span></div>
               <h3>SpendWise</h3>

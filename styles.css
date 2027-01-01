@@ -548,6 +548,11 @@ code { font-family: var(--font-mono); font-size: 0.86em; background: var(--surfa
 .p-link .ico { transition: transform 0.3s var(--ease); }
 .p-link:hover .ico { transform: translateX(4px); }
 
+/* A project with a screenshot takes the full width */
+.project.wide .p-art { flex-wrap: wrap; align-content: center; gap: 1.1rem; height: auto; padding: 1.4rem 1.6rem; }
+.p-shot { position: relative; display: block; width: 100%; height: auto; border-radius: 14px; box-shadow: 0 18px 40px -18px rgba(0, 0, 0, 0.7); transition: transform 0.6s var(--ease); }
+.project:hover .p-shot { transform: translateY(-3px); }
+
 /* ---------- Education ---------- */
 .edu-card { display: flex; align-items: center; gap: 1.3rem; padding: clamp(1.4rem, 3.4vw, 2.2rem); max-width: 760px; }
 .edu-ico { flex: none; width: 64px; height: 64px; margin: 0; font-size: 1.5rem; border-radius: 18px; }
@@ -884,6 +889,12 @@ body.modal-open { overflow: hidden; }
 
 @media (min-width: 720px) {
   .project-grid { grid-template-columns: repeat(2, 1fr); }
+  .project.wide { grid-column: 1 / -1; }
+}
+
+@media (min-width: 900px) {
+  .project.wide { flex-direction: row; }
+  .project.wide .p-art { flex: 0 0 52%; border-right: 1px solid var(--border); border-bottom: 0; }
 }
 
 @media (min-width: 960px) {

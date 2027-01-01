@@ -344,6 +344,30 @@
   /* ---------- Case studies ---------- */
   var CASES = [
     {
+      id: 'deskpilot', title: 'DeskPilot AI', sub: 'Voice-first AI assistant for Windows', hue: 222, icon: 'i-pointer',
+      badge: ['info', 'Desktop app'], kind: 'Personal project',
+      overview: 'A Windows assistant you talk to. It takes one screenshot when you ask, answers out loud and points at what it means. It can also teach you a task step by step, do it in the app in front of you, or work in its own browser in the background. It began as a Windows take on the open-source project Clicky.',
+      role: 'Personal project — designed and built end to end.',
+      outcome: ['Pointed at the right control on all 50 sample screens of its benchmark, with its default AI', '2,900+ automated tests', 'Windows installer and a demo that needs no AI account'],
+      built: [
+        'Exact pointing: matches the AI\'s estimate with the controls Windows reports, so the pointer and clicks land on the real button',
+        'A screen agent that asks first, shows every step and pauses when you touch the mouse',
+        'Safety rules in code: sending needs an explicit request, and paying and deleting are left to the user',
+        'A background browser agent on a small DevTools Protocol client, with no browser framework',
+        'Speech to text and the default voice run on the PC; the answer starts playing while the rest is still being written',
+        'Meeting notes, dictation, and connected apps such as Gmail and GitHub'
+      ],
+      arch: {
+        layers: [
+          { label: 'Input', nodes: [{ t: 'Voice', d: ['faster-whisper, on the PC'] }, { t: 'Screen', d: ['One screenshot per question'] }] },
+          { label: 'Brain', nodes: [{ t: 'Intent router', d: ['Plain rules, no AI', 'Instant local commands'] }, { t: 'AI model', d: ['Claude, ChatGPT or Gemini', 'Local Ollama as a fallback'] }] },
+          { label: 'Action', nodes: [{ t: 'Pointer', d: ['Windows UI Automation'] }, { t: 'Screen agent', d: ['Mouse and keyboard', 'Safety checks'] }, { t: 'Browser agent', d: ['DevTools Protocol'] }] }
+        ],
+        links: ['question', 'reply']
+      },
+      stack: ['Python', 'PySide6 (Qt)', 'Windows UI Automation', 'faster-whisper', 'Kokoro TTS', 'DevTools Protocol', 'pytest', 'PyInstaller', 'Inno Setup']
+    },
+    {
       id: 'datalens', title: 'DataLens', sub: 'Android WiFi data usage tracker', hue: 300, icon: 'i-wifi',
       badge: ['info', 'Android app'], kind: 'Personal project',
       overview: 'A native Android app that shows how much WiFi data each app uses, with drill-down screens and a live-updating home-screen widget.',
